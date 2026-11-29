@@ -3,7 +3,6 @@ import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
 
 // Final manifesto text. docs/manifesto.md mirrors it — edit both together.
-const TITLE = "The plan: tech, for good, for Vietnam";
 
 const opening = [
   "Artificial intelligence, along with years of efforts to democratize technology, has made the tool much more accessible than ever, in terms of both creation and consumption.",
@@ -30,6 +29,13 @@ const techForGood = [
   "With the base of young talent we have been building in the Summer Fellowship Program, we strongly believe we can make this feasible together with like-minded young people, with the goal of doing good, through end-to-end involvement in making something that lasts and brings value.",
 ];
 
+// Break after the colon so the phrase "tech, for good, for Vietnam" stays together.
+const titleContent = (
+  <>
+    <span className="block">The plan:</span> tech, for good, for Vietnam
+  </>
+);
+
 const titleClass =
   "text-4xl font-normal leading-[1.12] tracking-[-0.025em] text-[#183253] [text-wrap:balance] md:text-5xl";
 const bodyClass = "flex flex-col gap-6 text-base leading-[1.7] text-[#183253] md:text-lg";
@@ -38,8 +44,8 @@ const subheadingClass = "mt-8 text-[22px] font-medium leading-snug tracking-[-0.
 /** The full manifesto, used as the body of /manifesto. */
 export function ManifestoArticle() {
   return (
-    <article className="mx-auto max-w-[680px] px-6 pb-24 pt-36 md:pb-32 md:pt-44">
-      <h1 className={titleClass}>{TITLE}</h1>
+    <article className="mx-auto max-w-[760px] px-6 pb-24 pt-36 md:pb-32 md:pt-44">
+      <h1 className={titleClass}>{titleContent}</h1>
       <p className="mt-4 text-[15px] text-[#52617b]">Project X Vietnam</p>
 
       <div className={`mt-12 md:mt-14 ${bodyClass}`}>
@@ -87,9 +93,9 @@ export function ManifestoArticle() {
 export function ManifestoTeaser() {
   return (
     <section aria-labelledby="manifesto-teaser-title" className="border-y border-[#dbe5f6] bg-white">
-      <Reveal className="mx-auto max-w-[680px] px-6 py-20 md:py-28">
+      <Reveal className="mx-auto max-w-[760px] px-6 py-20 md:py-28">
         <h2 id="manifesto-teaser-title" className={titleClass}>
-          {TITLE}
+          {titleContent}
         </h2>
         <div className={`mt-10 md:mt-12 ${bodyClass}`}>
           {opening.map((paragraph) => (
