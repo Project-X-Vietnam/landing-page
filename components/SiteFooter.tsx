@@ -17,13 +17,18 @@ export default function SiteFooter() {
           <span className="text-sm font-medium text-[#52617b]">© 2025 Project X Vietnam</span>
         </div>
         <div className="flex items-center gap-6">
-          {["Privacy", "Terms", "Contact"].map((item) => (
+          {[
+            { label: "Manifesto", href: "/manifesto" },
+            { label: "Privacy", href: "#" },
+            { label: "Terms", href: "#" },
+            { label: "Contact", href: "#" },
+          ].map((item) => (
             <a
-              key={item}
-              href="#"
+              key={item.label}
+              href={item.href}
               className="text-sm font-medium text-[#52617b] transition-colors duration-200 hover:text-[#0E56FA]"
             >
-              {item}
+              {item.label}
             </a>
           ))}
         </div>

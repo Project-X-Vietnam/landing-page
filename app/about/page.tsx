@@ -17,6 +17,7 @@ import {
 import SiteNav from "@/components/SiteNav";
 import SiteFooter from "@/components/SiteFooter";
 import Reveal from "@/components/Reveal";
+import { ManifestoTeaser } from "@/components/ManifestoSection";
 import Eyebrow from "@/components/Eyebrow";
 import AnimatedCounter from "@/components/AnimatedCounter";
 
@@ -126,6 +127,9 @@ export default function AboutPage() {
           </motion.p>
         </div>
       </section>
+
+      {/* ========== MANIFESTO SECTION ========== */}
+      <ManifestoTeaser />
 
       {/* ========== AT A GLANCE SECTION ========== */}
       <section className="bg-[#f6f9ff] py-16 md:py-24">
